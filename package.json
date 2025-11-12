@@ -1,0 +1,17 @@
+{
+  "name": "sdet-lean",
+  "version": "1.0.0",
+  "description": "Checkout flow for SauceDemo using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "show-report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  }
+}
